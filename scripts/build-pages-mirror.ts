@@ -57,7 +57,7 @@ function isGraduateFriendly(job: Job, description: string | null) {
 }
 
 function renderJob(job: Job) {
-  const description = cleanText(job.description);
+  const description = cleanText(job.description)?.replace(/Checked: \d{4}-\d{2}-\d{2}\.?/g, "").trim() ?? null;
   const postedAt = formatDate(job.posted_at);
   const location = cleanLocation(job.location);
   const searchable = `${job.title} ${job.company} ${location} ${job.source}`.toLowerCase();
@@ -286,11 +286,11 @@ async function main() {
       <main class="shell">
         <header class="topbar">
           <div>
-            <p class="eyebrow">Daily refreshed</p>
+            <p class="eyebrow">Hong Kong finance careers</p>
             <h1>66offer Hong Kong Finance Jobs</h1>
             <p class="intro">Fresh finance opportunities across Hong Kong, gathered in one place so you can spend less time searching and more time applying.</p>
           </div>
-          <div class="note">Newest first · since 2026-08-15</div>
+          <div class="note">Newest first</div>
         </header>
         <section class="toolbar" aria-label="Filter jobs">
           <label class="field"><span class="field-icon" aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Search roles, companies or locations" autocomplete="off" /></label>
