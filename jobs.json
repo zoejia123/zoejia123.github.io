@@ -1,5 +1,23 @@
 [
   {
+    "id": "8abd0e5d6202bd28f57bac20ae33d762",
+    "title": "ED - Quantitative Analyst",
+    "company": "Huatai Securities",
+    "location": "Hong Kong, Hong Kong",
+    "source": "Workday",
+    "apply_url": "https://htsc.wd102.myworkdayjobs.com/Huatai_Careers/job/Hong-Kong/ED---Quantitative-Analyst_",
+    "description": "About Us:\nHuatai International Financial Holdings Company Limited (“Huatai International” or “the Company”), is the only overseas wholly-owned or controlled subsidiary of Huatai Securities. Huatai International is the Huatai Group’s international arm which plays as a crucial role in the group's internationalization strategy by:\na) not only providing offshore capital market services (and a global business platform) but also provides onshore clients with valuable cross-border capital market services (aligned with the mainland China government’s policies and commercial intentions);\nb) actively making use of Huatai Securities’ leading position, distribution network and customer base in mainland China;\nc) integrating on a global basis across many jurisdictions and regions, a successful and fully integrated international financial platform with innovative financial services solutions.\nHuatai International operates as a holding company for consolidating all of the group’s cross-border businesses and companies under one umbrella, offering a truly unified and international business platform. In recognition of such international strength, the renowned international rating agency Standard and Poor’s has assigned Huatai International a “BBB+” rating (for long term) and “A-2” (for short-term).\nWe are seeking a highly skilled Quantitative Analyst to join our sell-side quant team, specializing in Rates, FX, and Commodities. You will be responsible for developing and maintaining pricing models, risk analytics, and trading tools for structured derivatives and flow products. This role sits at the intersection of trading, structuring, and risk management, requiring strong mathematical foundations, programming expertise, and commercial awareness.\nKey Responsibilities:\nPricing & Model Development\n- Design, implement, and calibrate pricing models for Rates (swaptions, inflation, exotics), FX (barriers, accumulators), and Commodities (oil, gas, power derivatives).\n- Enhance existing models for stochastic rates (e.g., Hull-White, LMM), FX local/stochastic vol (e.g., Heston, SABR), and commodity curve dynamics (mean-reverting jumps, seasonal adjustments).\n- Develop hybrid models for cross-asset products (e.g., FX-linked inflation swaps, commodity-IR hybrids).\nRisk Analytics & Trading Support\n- Implement scenario analysis tools for tail risks (e.g., yield curve inversions, commodity squeezes).\n- Compute and optimize XVA adjustments (CVA, FVA, MVA) for derivative portfolios.\n- Build real-time Greeks calculators and P&L explain tools for traders.\nInfrastructure & Automation\n- Optimize model performance via GPU acceleration (CUDA) or parallel computing.\n- Integrate models into the bank’s pricing/risk stack (Python/C++ libraries, Excel interfaces).\n- Automate curve construction and volatility surface calibration.\nRequirements:\nEducation:\n- MSc/PhD in Quantitative Finance, Math, Physics, or Engineering.\nExperience:\n- 15+ years in a sell-side quant role with direct exposure to Rates, FX, or Commodities.\nTechnical Skills:\n- Programming: Expert-level Python (NumPy, pandas) and C++ (modern standards).\n- Modeling: Deep knowledge of SDEs, PDEs, Monte Carlo, and Fourier methods.\nProducts: Hands-on experience with:\n- Rates: Caps, Swaptions, Bermudans, yield curve derivatives.\n- FX: TARF, PRDC.\n- Commodities: Mid-Curve Options, Swing Options, Seasonality Models.",
+    "category": null,
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "posted_at": "2026-12-30T02:20:01.350Z",
+    "active": true,
+    "first_seen_at": "2026-12-30T02:19:32.436Z",
+    "last_seen_at": "2026-12-30T02:19:32.436Z",
+    "updated_at": "2026-12-30T02:19:32.436Z"
+  },
+  {
     "id": "3370e533d3c4ca1c0bc3e419a02b95ef",
     "title": "Product Operations Associate",
     "company": "Crypto.com",
